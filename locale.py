@@ -1,0 +1,7 @@
+MAIN_COLOUR='Основной цвет'
+TYPE_OF_SHOE = 'Вид обуви'
+SEASON='Сезон'
+SIZE='Размеры'
+UPPER_MATERIAL='Материал верха'
+COUNTRY_OF_ORIGIN='Страна производитель'
+ARTICLE='Артикль'
